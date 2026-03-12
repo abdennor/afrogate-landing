@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "solutions": "Solutions",
+    "methodology": "Methodology",
+    "about": "About",
+    "blog": "News",
+    "login": "Log in to Educated",
+    "contact": "Contact Us",
+    "switchLang": "Language"
+  },
+  "hero": {
+    "badge": "Strategic Capacity Building Partner in Algeria",
+    "title": "Empowering the Future of",
+    "titleHighlight": "Institutions & Leaders",
+    "description": "We design structured training programs that enhance performance, strengthen organizations, and develop future-ready professionals across B2B, B2G, and B2C sectors.",
+    "cta": "Request a Consultation",
+    "ctaSecondary": "See our Methodology",
+    "trust": "Trusted by forward-thinking organizations:"
+  },
+  "solutions": {
+    "title": "Tailored Solutions for Every Sector",
+    "description": "Select your profile to discover how Afrogate Institute can address your specific strategic objectives.",
+    "b2b": {
+      "tab": "Enterprises (B2B)",
+      "title": "Corporate Training & Institutional Development",
+      "description": "We partner with forward-thinking enterprises in Algeria to upskill their workforce, optimize operational performance, and foster leadership capabilities tailored to their industry.",
+      "features": [
+        "Customized Corporate Training Programs",
+        "Executive Leadership Coaching",
+        "Team Performance Audits",
+        "Skills Development Plans"
+      ],
+      "cta": "Request Corporate Quote",
+      "imageAlt": "Corporate Training Session"
+    },
+    "b2g": {
+      "tab": "Public Sector (B2G)",
+      "title": "Public Sector Capacity Building",
+      "description": "Afrogate Institute provides specialized developmental programs designed to enhance the efficiency, governance, and project management capabilities of government institutions.",
+      "features": [
+        "Strategic Management for Public Entities",
+        "Digital Transformation Workshops",
+        "Governance & Compliance Training",
+        "Public Project Management"
+      ],
+      "cta": "Consult with our B2G Team",
+      "imageAlt": "Public Sector Capacity Building"
+    },
+    "b2c": {
+      "tab": "Professionals (B2C)",
+      "title": "Professional Certifications",
+      "description": "Elevate your personal career trajectory with internationally recognized certifications and high-impact skills training designed for ambitious professionals.",
+      "features": [
+        "Accredited Professional Certifications",
+        "Access to the \"Educated\" E-Learning Portal",
+        "Intensive Technical Skills Training",
+        "Personalized Career Coaching"
+      ],
+      "cta": "Browse Certification Catalog",
+      "imageAlt": "Professional Certification"
+    }
+  },
+  "methodology": {
+    "title": "Our Methodology",
+    "description": "A structured three-phase approach to guarantee measurable results and lasting impact.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Diagnostic & Analysis",
+        "description": "We conduct an in-depth audit of your needs, organizational environment, and strategic objectives to design a perfectly aligned solution."
+      },
+      {
+        "number": "02",
+        "title": "Design & Engineering",
+        "description": "Our learning engineers design a tailored program, combining proven methods with modern tools to maximize engagement and retention."
+      },
+      {
+        "number": "03",
+        "title": "Deployment & Follow-up",
+        "description": "We ensure the program's deployment with continuous support, regular evaluations, and adjustments to guarantee that objectives are met."
+      }
+    ]
+  },
+  "about": {
+    "title": "About Afrogate Institute",
+    "description": "Founded with the vision of transforming the educational and professional landscape in Algeria, Afrogate Institute is your strategic partner for skills development and institutional strengthening.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "To support organizations and individuals in their transformation by providing innovative training programs adapted to the challenges of the Algerian market and international standards."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To become the reference in professional training and institutional development in Algeria and North Africa."
+    },
+    "stats": {
+      "programs": "Programs Designed",
+      "programsValue": "50+",
+      "sectors": "Sectors Covered",
+      "sectorsValue": "12",
+      "satisfaction": "Satisfaction Rate",
+      "satisfactionValue": "97%"
+    }
+  },
+  "partners": {
+    "title": "Our Partners & Network",
+    "description": "We collaborate with leading institutions to deliver world-class training programs.",
+    "cta": "Become a Partner"
+  },
+  "footer": {
+    "description": "Strategic training and capacity-building partner in Algeria.",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "contact": "Contact",
+    "corporateTraining": "Corporate Training",
+    "publicSector": "Public Sector",
+    "certifications": "Certifications",
+    "elearning": "Educated Platform",
+    "address": "Algiers, Algeria",
+    "email": "contact@afrogate-institute.dz",
+    "phone": "+213 XX XX XX XX",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use"
+  },
+  "educated": {
+    "subtitle": "Your Continuous Learning Platform",
+    "data": {
+      "title": "Online Training Modules",
+      "sub": "Access your programs from anywhere"
+    },
+    "communication": {
+      "title": "Professional Networking",
+      "sub": "Collaborate with peers & trainers"
+    },
+    "automation": {
+      "title": "Certifications & Progress",
+      "sub": "Track achievements & validate skills"
+    },
+    "personalization": {
+      "title": "Adaptive Learning Path",
+      "sub": "A personalized development plan"
+    }
+  }
+}

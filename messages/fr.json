@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "solutions": "Solutions",
+    "methodology": "Méthodologie",
+    "about": "À propos",
+    "blog": "Actualités",
+    "login": "Accéder à Educated",
+    "contact": "Nous contacter",
+    "switchLang": "Langue"
+  },
+  "hero": {
+    "badge": "Partenaire stratégique de formation en Algérie",
+    "title": "Construire l'avenir des",
+    "titleHighlight": "Institutions & Leaders",
+    "description": "Nous concevons des programmes de formation structurés qui renforcent la performance, consolident les organisations et développent des professionnels prêts pour demain — dans les secteurs B2B, B2G et B2C.",
+    "cta": "Demander une consultation",
+    "ctaSecondary": "Découvrir notre méthodologie",
+    "trust": "Partenaires de confiance :"
+  },
+  "solutions": {
+    "title": "Des solutions adaptées à chaque secteur",
+    "description": "Sélectionnez votre profil pour découvrir comment Afrogate Institute répond à vos objectifs stratégiques.",
+    "b2b": {
+      "tab": "Entreprises (B2B)",
+      "title": "Formation Corporative & Développement Institutionnel",
+      "description": "Nous accompagnons les entreprises algériennes dans le renforcement des compétences de leurs équipes, l'optimisation des performances opérationnelles et le développement du leadership adapté à leur secteur.",
+      "features": [
+        "Programmes de formation sur mesure",
+        "Coaching en leadership exécutif",
+        "Audits de performance d'équipe",
+        "Plans de développement des compétences"
+      ],
+      "cta": "Demander un devis entreprise",
+      "imageAlt": "Session de formation corporative"
+    },
+    "b2g": {
+      "tab": "Secteur Public (B2G)",
+      "title": "Renforcement des Capacités du Secteur Public",
+      "description": "Afrogate Institute propose des programmes spécialisés conçus pour améliorer l'efficacité, la gouvernance et les capacités de gestion de projet des institutions publiques.",
+      "features": [
+        "Management stratégique des entités publiques",
+        "Ateliers de transformation digitale",
+        "Formation en gouvernance et conformité",
+        "Gestion de projets publics"
+      ],
+      "cta": "Consulter notre équipe B2G",
+      "imageAlt": "Renforcement des capacités du secteur public"
+    },
+    "b2c": {
+      "tab": "Professionnels (B2C)",
+      "title": "Certifications Professionnelles",
+      "description": "Accélérez votre trajectoire de carrière grâce à des certifications reconnues internationalement et des formations à fort impact conçues pour les professionnels ambitieux.",
+      "features": [
+        "Certifications professionnelles accréditées",
+        "Accès au portail e-learning « Educated »",
+        "Formations intensives en compétences techniques",
+        "Accompagnement de carrière personnalisé"
+      ],
+      "cta": "Parcourir le catalogue",
+      "imageAlt": "Certification professionnelle"
+    }
+  },
+  "methodology": {
+    "title": "Notre méthodologie",
+    "description": "Une approche structurée en trois phases pour garantir des résultats mesurables et un impact durable.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Diagnostic & Analyse",
+        "description": "Nous réalisons un audit approfondi de vos besoins, de votre environnement organisationnel et de vos objectifs stratégiques pour concevoir une solution parfaitement alignée."
+      },
+      {
+        "number": "02",
+        "title": "Conception & Ingénierie",
+        "description": "Nos ingénieurs pédagogiques conçoivent un programme sur mesure, combinant des méthodes éprouvées avec des outils modernes pour maximiser l'engagement et la rétention."
+      },
+      {
+        "number": "03",
+        "title": "Déploiement & Suivi",
+        "description": "Nous assurons le déploiement du programme avec un accompagnement continu, des évaluations régulières et des ajustements pour garantir l'atteinte des objectifs."
+      }
+    ]
+  },
+  "about": {
+    "title": "À propos d'Afrogate Institute",
+    "description": "Fondé avec la vision de transformer le paysage éducatif et professionnel en Algérie, Afrogate Institute est votre partenaire stratégique pour le développement des compétences et le renforcement institutionnel.",
+    "mission": {
+      "title": "Notre mission",
+      "text": "Accompagner les organisations et les individus dans leur transformation en fournissant des programmes de formation innovants, adaptés aux défis du marché algérien et aux standards internationaux."
+    },
+    "vision": {
+      "title": "Notre vision",
+      "text": "Devenir la référence en matière de formation professionnelle et de développement institutionnel en Algérie et en Afrique du Nord."
+    },
+    "stats": {
+      "programs": "Programmes conçus",
+      "programsValue": "50+",
+      "sectors": "Secteurs couverts",
+      "sectorsValue": "12",
+      "satisfaction": "Taux de satisfaction",
+      "satisfactionValue": "97%"
+    }
+  },
+  "partners": {
+    "title": "Nos partenaires & réseau",
+    "description": "Nous collaborons avec des institutions de premier plan pour offrir des formations de qualité internationale.",
+    "cta": "Devenir partenaire"
+  },
+  "footer": {
+    "description": "Partenaire stratégique de formation et de renforcement des capacités en Algérie.",
+    "quickLinks": "Liens rapides",
+    "services": "Nos services",
+    "contact": "Contact",
+    "corporateTraining": "Formation corporative",
+    "publicSector": "Secteur public",
+    "certifications": "Certifications",
+    "elearning": "Plateforme Educated",
+    "address": "Alger, Algérie",
+    "email": "contact@afrogate-institute.dz",
+    "phone": "+213 XX XX XX XX",
+    "rights": "Tous droits réservés.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation"
+  },
+  "educated": {
+    "subtitle": "Votre plateforme de formation continue",
+    "data": {
+      "title": "Modules de formation en ligne",
+      "sub": "Accédez à vos parcours depuis n'importe où"
+    },
+    "communication": {
+      "title": "Réseau & échanges professionnels",
+      "sub": "Collaborez avec vos pairs et formateurs"
+    },
+    "automation": {
+      "title": "Certifications & progression",
+      "sub": "Suivez vos acquis et validez vos compétences"
+    },
+    "personalization": {
+      "title": "Parcours adaptatif",
+      "sub": "Un plan de développement personnalisé"
+    }
+  }
+}
